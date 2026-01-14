@@ -3,7 +3,7 @@ class Car:
     def __init__(self,brand,model):
         self.__brand = brand
         self.__model = model 
-        Car.total_Car+= 1
+        Car.total_Car += 1
 
     def get_brand(self):
         return self.__brand +" "
